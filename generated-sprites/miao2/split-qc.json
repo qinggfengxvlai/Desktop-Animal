@@ -1,0 +1,792 @@
+{
+  "cell_size": [
+    96,
+    96
+  ],
+  "directions": {
+    "down": [
+      {
+        "source_frame": 1,
+        "file": "down/down-1.png",
+        "source_bbox": [
+          23,
+          11,
+          72,
+          91
+        ],
+        "centered_bbox": [
+          23,
+          8,
+          72,
+          88
+        ],
+        "bbox_center": [
+          47.5,
+          48.0
+        ],
+        "visible_pixels_before": 2430,
+        "visible_pixels_after": 2430,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 2,
+        "file": "down/down-2.png",
+        "source_bbox": [
+          24,
+          11,
+          72,
+          91
+        ],
+        "centered_bbox": [
+          24,
+          8,
+          72,
+          88
+        ],
+        "bbox_center": [
+          48.0,
+          48.0
+        ],
+        "visible_pixels_before": 2427,
+        "visible_pixels_after": 2427,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 3,
+        "file": "down/down-3.png",
+        "source_bbox": [
+          24,
+          11,
+          72,
+          91
+        ],
+        "centered_bbox": [
+          24,
+          8,
+          72,
+          88
+        ],
+        "bbox_center": [
+          48.0,
+          48.0
+        ],
+        "visible_pixels_before": 2455,
+        "visible_pixels_after": 2455,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 4,
+        "file": "down/down-4.png",
+        "source_bbox": [
+          24,
+          11,
+          72,
+          91
+        ],
+        "centered_bbox": [
+          24,
+          8,
+          72,
+          88
+        ],
+        "bbox_center": [
+          48.0,
+          48.0
+        ],
+        "visible_pixels_before": 2441,
+        "visible_pixels_after": 2441,
+        "pixel_loss": 0,
+        "edge_touch": false
+      }
+    ],
+    "left": [
+      {
+        "source_frame": 5,
+        "file": "left/left-1.png",
+        "source_bbox": [
+          24,
+          12,
+          71,
+          91
+        ],
+        "centered_bbox": [
+          24,
+          8,
+          71,
+          87
+        ],
+        "bbox_center": [
+          47.5,
+          47.5
+        ],
+        "visible_pixels_before": 2252,
+        "visible_pixels_after": 2252,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 6,
+        "file": "left/left-2.png",
+        "source_bbox": [
+          24,
+          12,
+          71,
+          91
+        ],
+        "centered_bbox": [
+          24,
+          8,
+          71,
+          87
+        ],
+        "bbox_center": [
+          47.5,
+          47.5
+        ],
+        "visible_pixels_before": 2263,
+        "visible_pixels_after": 2263,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 7,
+        "file": "left/left-3.png",
+        "source_bbox": [
+          25,
+          13,
+          71,
+          91
+        ],
+        "centered_bbox": [
+          25,
+          9,
+          71,
+          87
+        ],
+        "bbox_center": [
+          48.0,
+          48.0
+        ],
+        "visible_pixels_before": 2177,
+        "visible_pixels_after": 2177,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 8,
+        "file": "left/left-4.png",
+        "source_bbox": [
+          24,
+          13,
+          72,
+          91
+        ],
+        "centered_bbox": [
+          24,
+          9,
+          72,
+          87
+        ],
+        "bbox_center": [
+          48.0,
+          48.0
+        ],
+        "visible_pixels_before": 2201,
+        "visible_pixels_after": 2201,
+        "pixel_loss": 0,
+        "edge_touch": false
+      }
+    ],
+    "right": [
+      {
+        "source_frame": 9,
+        "file": "right/right-1.png",
+        "source_bbox": [
+          25,
+          13,
+          71,
+          91
+        ],
+        "centered_bbox": [
+          25,
+          9,
+          71,
+          87
+        ],
+        "bbox_center": [
+          48.0,
+          48.0
+        ],
+        "visible_pixels_before": 2184,
+        "visible_pixels_after": 2184,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 10,
+        "file": "right/right-2.png",
+        "source_bbox": [
+          25,
+          13,
+          71,
+          91
+        ],
+        "centered_bbox": [
+          25,
+          9,
+          71,
+          87
+        ],
+        "bbox_center": [
+          48.0,
+          48.0
+        ],
+        "visible_pixels_before": 2171,
+        "visible_pixels_after": 2171,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 11,
+        "file": "right/right-3.png",
+        "source_bbox": [
+          24,
+          13,
+          71,
+          91
+        ],
+        "centered_bbox": [
+          24,
+          9,
+          71,
+          87
+        ],
+        "bbox_center": [
+          47.5,
+          48.0
+        ],
+        "visible_pixels_before": 2179,
+        "visible_pixels_after": 2179,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 12,
+        "file": "right/right-4.png",
+        "source_bbox": [
+          25,
+          13,
+          71,
+          91
+        ],
+        "centered_bbox": [
+          25,
+          9,
+          71,
+          87
+        ],
+        "bbox_center": [
+          48.0,
+          48.0
+        ],
+        "visible_pixels_before": 2144,
+        "visible_pixels_after": 2144,
+        "pixel_loss": 0,
+        "edge_touch": false
+      }
+    ],
+    "up": [
+      {
+        "source_frame": 13,
+        "file": "up/up-1.png",
+        "source_bbox": [
+          25,
+          7,
+          70,
+          91
+        ],
+        "centered_bbox": [
+          25,
+          6,
+          70,
+          90
+        ],
+        "bbox_center": [
+          47.5,
+          48.0
+        ],
+        "visible_pixels_before": 2424,
+        "visible_pixels_after": 2424,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 14,
+        "file": "up/up-2.png",
+        "source_bbox": [
+          25,
+          7,
+          70,
+          91
+        ],
+        "centered_bbox": [
+          25,
+          6,
+          70,
+          90
+        ],
+        "bbox_center": [
+          47.5,
+          48.0
+        ],
+        "visible_pixels_before": 2414,
+        "visible_pixels_after": 2414,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 15,
+        "file": "up/up-3.png",
+        "source_bbox": [
+          25,
+          7,
+          70,
+          91
+        ],
+        "centered_bbox": [
+          25,
+          6,
+          70,
+          90
+        ],
+        "bbox_center": [
+          47.5,
+          48.0
+        ],
+        "visible_pixels_before": 2409,
+        "visible_pixels_after": 2409,
+        "pixel_loss": 0,
+        "edge_touch": false
+      },
+      {
+        "source_frame": 16,
+        "file": "up/up-4.png",
+        "source_bbox": [
+          25,
+          7,
+          70,
+          91
+        ],
+        "centered_bbox": [
+          25,
+          6,
+          70,
+          90
+        ],
+        "bbox_center": [
+          47.5,
+          48.0
+        ],
+        "visible_pixels_before": 2379,
+        "visible_pixels_after": 2379,
+        "pixel_loss": 0,
+        "edge_touch": false
+      }
+    ]
+  },
+  "all_frames": [
+    {
+      "source_frame": 1,
+      "file": "down/down-1.png",
+      "source_bbox": [
+        23,
+        11,
+        72,
+        91
+      ],
+      "centered_bbox": [
+        23,
+        8,
+        72,
+        88
+      ],
+      "bbox_center": [
+        47.5,
+        48.0
+      ],
+      "visible_pixels_before": 2430,
+      "visible_pixels_after": 2430,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 2,
+      "file": "down/down-2.png",
+      "source_bbox": [
+        24,
+        11,
+        72,
+        91
+      ],
+      "centered_bbox": [
+        24,
+        8,
+        72,
+        88
+      ],
+      "bbox_center": [
+        48.0,
+        48.0
+      ],
+      "visible_pixels_before": 2427,
+      "visible_pixels_after": 2427,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 3,
+      "file": "down/down-3.png",
+      "source_bbox": [
+        24,
+        11,
+        72,
+        91
+      ],
+      "centered_bbox": [
+        24,
+        8,
+        72,
+        88
+      ],
+      "bbox_center": [
+        48.0,
+        48.0
+      ],
+      "visible_pixels_before": 2455,
+      "visible_pixels_after": 2455,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 4,
+      "file": "down/down-4.png",
+      "source_bbox": [
+        24,
+        11,
+        72,
+        91
+      ],
+      "centered_bbox": [
+        24,
+        8,
+        72,
+        88
+      ],
+      "bbox_center": [
+        48.0,
+        48.0
+      ],
+      "visible_pixels_before": 2441,
+      "visible_pixels_after": 2441,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 5,
+      "file": "left/left-1.png",
+      "source_bbox": [
+        24,
+        12,
+        71,
+        91
+      ],
+      "centered_bbox": [
+        24,
+        8,
+        71,
+        87
+      ],
+      "bbox_center": [
+        47.5,
+        47.5
+      ],
+      "visible_pixels_before": 2252,
+      "visible_pixels_after": 2252,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 6,
+      "file": "left/left-2.png",
+      "source_bbox": [
+        24,
+        12,
+        71,
+        91
+      ],
+      "centered_bbox": [
+        24,
+        8,
+        71,
+        87
+      ],
+      "bbox_center": [
+        47.5,
+        47.5
+      ],
+      "visible_pixels_before": 2263,
+      "visible_pixels_after": 2263,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 7,
+      "file": "left/left-3.png",
+      "source_bbox": [
+        25,
+        13,
+        71,
+        91
+      ],
+      "centered_bbox": [
+        25,
+        9,
+        71,
+        87
+      ],
+      "bbox_center": [
+        48.0,
+        48.0
+      ],
+      "visible_pixels_before": 2177,
+      "visible_pixels_after": 2177,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 8,
+      "file": "left/left-4.png",
+      "source_bbox": [
+        24,
+        13,
+        72,
+        91
+      ],
+      "centered_bbox": [
+        24,
+        9,
+        72,
+        87
+      ],
+      "bbox_center": [
+        48.0,
+        48.0
+      ],
+      "visible_pixels_before": 2201,
+      "visible_pixels_after": 2201,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 9,
+      "file": "right/right-1.png",
+      "source_bbox": [
+        25,
+        13,
+        71,
+        91
+      ],
+      "centered_bbox": [
+        25,
+        9,
+        71,
+        87
+      ],
+      "bbox_center": [
+        48.0,
+        48.0
+      ],
+      "visible_pixels_before": 2184,
+      "visible_pixels_after": 2184,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 10,
+      "file": "right/right-2.png",
+      "source_bbox": [
+        25,
+        13,
+        71,
+        91
+      ],
+      "centered_bbox": [
+        25,
+        9,
+        71,
+        87
+      ],
+      "bbox_center": [
+        48.0,
+        48.0
+      ],
+      "visible_pixels_before": 2171,
+      "visible_pixels_after": 2171,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 11,
+      "file": "right/right-3.png",
+      "source_bbox": [
+        24,
+        13,
+        71,
+        91
+      ],
+      "centered_bbox": [
+        24,
+        9,
+        71,
+        87
+      ],
+      "bbox_center": [
+        47.5,
+        48.0
+      ],
+      "visible_pixels_before": 2179,
+      "visible_pixels_after": 2179,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 12,
+      "file": "right/right-4.png",
+      "source_bbox": [
+        25,
+        13,
+        71,
+        91
+      ],
+      "centered_bbox": [
+        25,
+        9,
+        71,
+        87
+      ],
+      "bbox_center": [
+        48.0,
+        48.0
+      ],
+      "visible_pixels_before": 2144,
+      "visible_pixels_after": 2144,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 13,
+      "file": "up/up-1.png",
+      "source_bbox": [
+        25,
+        7,
+        70,
+        91
+      ],
+      "centered_bbox": [
+        25,
+        6,
+        70,
+        90
+      ],
+      "bbox_center": [
+        47.5,
+        48.0
+      ],
+      "visible_pixels_before": 2424,
+      "visible_pixels_after": 2424,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 14,
+      "file": "up/up-2.png",
+      "source_bbox": [
+        25,
+        7,
+        70,
+        91
+      ],
+      "centered_bbox": [
+        25,
+        6,
+        70,
+        90
+      ],
+      "bbox_center": [
+        47.5,
+        48.0
+      ],
+      "visible_pixels_before": 2414,
+      "visible_pixels_after": 2414,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 15,
+      "file": "up/up-3.png",
+      "source_bbox": [
+        25,
+        7,
+        70,
+        91
+      ],
+      "centered_bbox": [
+        25,
+        6,
+        70,
+        90
+      ],
+      "bbox_center": [
+        47.5,
+        48.0
+      ],
+      "visible_pixels_before": 2409,
+      "visible_pixels_after": 2409,
+      "pixel_loss": 0,
+      "edge_touch": false
+    },
+    {
+      "source_frame": 16,
+      "file": "up/up-4.png",
+      "source_bbox": [
+        25,
+        7,
+        70,
+        91
+      ],
+      "centered_bbox": [
+        25,
+        6,
+        70,
+        90
+      ],
+      "bbox_center": [
+        47.5,
+        48.0
+      ],
+      "visible_pixels_before": 2379,
+      "visible_pixels_after": 2379,
+      "pixel_loss": 0,
+      "edge_touch": false
+    }
+  ],
+  "summary": {
+    "frame_count": 16,
+    "pixel_loss_frames": [],
+    "edge_touch_frames": [],
+    "max_center_error": 0.5
+  }
+}

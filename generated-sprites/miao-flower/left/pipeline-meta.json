@@ -1,0 +1,155 @@
+{
+  "target": "player",
+  "mode": "walk",
+  "prompt": "",
+  "role": "",
+  "input": "D:\\user\\Project\\Software\\\u684c\u9762\u5ba0\u7269\\generated-sprites\\miao-left-walk\\raw-sheet.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 140,
+  "rows": 2,
+  "cols": 2,
+  "cell_size": 128,
+  "fit_scale": 0.92,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "feet",
+  "shared_scale": true,
+  "component_mode": "all",
+  "component_padding": 6,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "miao_left_walk-1",
+    "miao_left_walk-2",
+    "miao_left_walk-3",
+    "miao_left_walk-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "component_mode": "all",
+      "component_count": 7,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        214,
+        62,
+        486,
+        577
+      ],
+      "edge_touch": false,
+      "output_size": [
+        62,
+        117
+      ],
+      "paste_position": [
+        33,
+        6
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "component_mode": "all",
+      "component_count": 9,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        108,
+        76,
+        399,
+        577
+      ],
+      "edge_touch": false,
+      "output_size": [
+        66,
+        114
+      ],
+      "paste_position": [
+        31,
+        9
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "component_mode": "all",
+      "component_count": 6,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        214,
+        35,
+        486,
+        549
+      ],
+      "edge_touch": false,
+      "output_size": [
+        62,
+        117
+      ],
+      "paste_position": [
+        33,
+        6
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "component_mode": "all",
+      "component_count": 5,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        115,
+        45,
+        404,
+        545
+      ],
+      "edge_touch": false,
+      "output_size": [
+        66,
+        114
+      ],
+      "paste_position": [
+        31,
+        9
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

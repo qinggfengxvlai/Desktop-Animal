@@ -1,0 +1,10 @@
+﻿node_modules/
+dist/
+release/
+output/
+.electron-test-profile/
+.publish/
+.superpowers/
+*.log
+.DS_Store
+Thumbs.db

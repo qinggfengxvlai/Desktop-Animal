@@ -1,0 +1,175 @@
+{
+  "target": "player",
+  "mode": "drag",
+  "prompt": "",
+  "role": "",
+  "input": "D:\\user\\Project\\Software\\\u684c\u9762\u5ba0\u7269\\generated-sprites\\miao2\\drag\\raw-sheet.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 160,
+  "rows": 2,
+  "cols": 2,
+  "cell_size": 128,
+  "fit_scale": 0.92,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "largest",
+  "component_padding": 6,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "drag-1",
+    "drag-2",
+    "drag-3",
+    "drag-4"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "component_mode": "largest",
+      "component_count": 2,
+      "selected_component_area": 86028,
+      "selected_component_bbox": [
+        178,
+        76,
+        470,
+        539
+      ],
+      "crop_bbox": [
+        172,
+        70,
+        476,
+        545
+      ],
+      "edge_touch": false,
+      "output_size": [
+        75,
+        117
+      ],
+      "paste_position": [
+        26,
+        5
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 90038,
+      "selected_component_bbox": [
+        68,
+        84,
+        397,
+        542
+      ],
+      "crop_bbox": [
+        62,
+        78,
+        403,
+        548
+      ],
+      "edge_touch": false,
+      "output_size": [
+        84,
+        116
+      ],
+      "paste_position": [
+        22,
+        6
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "component_mode": "largest",
+      "component_count": 2,
+      "selected_component_area": 85225,
+      "selected_component_bbox": [
+        179,
+        62,
+        470,
+        522
+      ],
+      "crop_bbox": [
+        173,
+        56,
+        476,
+        528
+      ],
+      "edge_touch": false,
+      "output_size": [
+        75,
+        117
+      ],
+      "paste_position": [
+        26,
+        5
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 90546,
+      "selected_component_bbox": [
+        73,
+        73,
+        404,
+        535
+      ],
+      "crop_bbox": [
+        67,
+        67,
+        410,
+        541
+      ],
+      "edge_touch": false,
+      "output_size": [
+        85,
+        117
+      ],
+      "paste_position": [
+        21,
+        5
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

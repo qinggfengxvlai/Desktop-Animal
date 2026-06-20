@@ -1,0 +1,44 @@
+{
+  "name": "desktop-pet-prototype",
+  "version": "0.1.0",
+  "description": "Lightweight Electron desktop pet prototype.",
+  "author": "RottenWhiksey",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "pack": "electron-builder --dir",
+    "package:win": "electron-packager . \"Desktop Pet\" --platform=win32 --arch=x64 --out=release --overwrite --ignore=\"^/(dist|release|output|tests|docs)(/|$)\"",
+    "dist": "electron-builder --win nsis",
+    "start": "electron .",
+    "test": "node --test tests/*.test.js"
+  },
+  "build": {
+    "appId": "com.desktop.pet.prototype",
+    "productName": "Desktop Pet",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "generated-sprites/**/*",
+      "淼1.png",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^42.4.0",
+    "electron-builder": "^26.15.3",
+    "electron-packager": "^17.1.2"
+  }
+}

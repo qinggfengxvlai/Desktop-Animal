@@ -1,0 +1,3 @@
+Create a four-frame 2x2 dragging animation for the miao2 desktop-pet character. Preserve the exact chestnut-brown hair, warm skin, pale icy-blue hoodie, white shirt, dark navy skirt, white socks, white/light-gray shoes, chibi proportions, and crisp pixel-art rendering.
+
+Frames: centered suspended pose, gentle sway left, centered suspended pose, gentle sway right. Feet remain off the ground and hair follows the body motion. Do not draw a cursor, hand, rope, prop, ground shadow, motion line, or detached effect. Keep the complete character centered, consistently scaled, and fully contained in each cell. Use a solid #FF00FF background with no text, borders, or labels.
